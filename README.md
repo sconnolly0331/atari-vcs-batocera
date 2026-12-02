@@ -15,7 +15,7 @@ Automation scripts and configuration for an **Atari VCS running Batocera 42**, s
 
 - **Batocera.linux 42**
 - AMD Radeon Vega 3 — OpenGL 4.6, Vulkan (RADV)
-- Host LAN IP: `192.168.68.62`
+- Host LAN IP: `192.168.68.54`
 
 ---
 
@@ -70,7 +70,7 @@ curl -sL https://raw.githubusercontent.com/sconnolly0331/atari-vcs-batocera/main
 ```
 
 The script auto-detects whether the Pi is running **Batocera**, **RetroPie**, or bare **RetroArch** and writes the correct config. It sets:
-- Host IP: `192.168.68.62`
+- Host IP: `192.168.68.54`
 - Port: `55435`
 - Player name: `Player 2`
 
@@ -94,11 +94,11 @@ The script auto-detects whether the Pi is running **Batocera**, **RetroPie**, or
 
 **If Pi is running bare RetroArch:**
 1. Main Menu → Netplay → Connect to Netplay Host
-2. Enter IP: `192.168.68.62`, Port: `55435`
+2. Enter IP: `192.168.68.54`, Port: `55435`
 
 **Command-line join (any platform):**
 ```bash
-retroarch --connect 192.168.68.62 --port 55435 -L /path/to/core.so /path/to/rom
+retroarch --connect 192.168.68.54 --port 55435 -L /path/to/core.so /path/to/rom
 ```
 
 ---
@@ -123,7 +123,7 @@ These cores are lightweight and netplay reliably:
 | Problem | Fix |
 |---------|-----|
 | Client can't connect | Check both machines are on same LAN; confirm host launched first |
-| Game desyncs immediately | ROMs must be identical — copy from VCS share `\192.168.68.62\share` |
+| Game desyncs immediately | ROMs must be identical — copy from VCS share `\192.168.68.54\share` |
 | Wrong core on client | Client must use same core as host — check RetroArch → Information → Core Information |
 | VCS froze launching | Model 2 / Model 3 are not RetroArch cores — they can't netplay, use a different system |
 | Player tags appear but no input | Controller not mapped on client — RetroArch → Settings → Input → Port 2 |
