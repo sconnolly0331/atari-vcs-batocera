@@ -2,7 +2,7 @@
 # Drop this on the second machine and run it as root.
 # Detects Batocera vs RetroPie and applies correct client netplay config.
 
-HOST_IP="192.168.68.57"
+HOST_IP="192.168.68.62"
 HOST_PORT="55435"
 PLAYER_NAME="Player 2"
 
